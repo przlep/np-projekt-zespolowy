@@ -2,4 +2,4 @@
 
 Program liczy słowa rozdzielone białymi znakami.
 
-Swieta! --> 1 slowo
+Swieta wesołe! --> 2 słowa
