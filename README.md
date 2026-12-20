@@ -2,4 +2,4 @@
 
 Program liczy słowa rozdzielone białymi znakami.
 
-Swieta!
+Swieta! --> 1 slowo
